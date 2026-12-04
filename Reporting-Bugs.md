@@ -14,4 +14,4 @@ To report a non-security bug, first, go to the [issues tab](https://github.com/1
 
 6. (Optional, but helpful) Any screenshots?
 
-Make sure to label this issue with the bug label
+Make sure to label this issue with the ```type: bug``` label
