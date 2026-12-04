@@ -1,1 +1,1 @@
-Welcome to the Scoutmaster wiki!
+Welcome to the Scoutmaster wiki! This wiki is still under construction
