@@ -1,5 +1,3 @@
-# Welcome to the contributing guide!
-
 Scoutmaster is a project made for the community, and we want to thank you for taking time out of your day to make it a better tool for the community. Please read this full guide before you contribute. If you are contributing code, check the sidebar for the individual guides on each type (e.g. Backend, UI, Localization, etc...)
 
 ## Rules
