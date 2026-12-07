@@ -9,7 +9,6 @@ Start off by opening the web console, and then open design mode
 _2. Test The Following Screen Sizes_
 
 Test a phone, a tablet, a regular desktop, and then a desktop with a screen height of 601 pixels, and a desktop with a screen height of 901 pixels.
-
 <br>
 <br>
 _3. Attach Screenshots_
